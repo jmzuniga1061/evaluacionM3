@@ -1,0 +1,221 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background: #370f6f;
+}
+
+.container {
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    background: #64208f;
+}
+
+@media (min-width: 900px) {
+    .container {
+        align-items: stretch;
+        justify-content: flex-start;
+    }
+    .main-card, .info-section {
+        max-width: 100vw;
+        min-width: 0;
+        width: 60vw;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .main-card {
+        margin-top: 40px;
+    }
+    .players-row {
+        width: 100%;
+    }
+    .footer-menu {
+        max-width: 100vw;
+        min-width: 0;
+        width: 60vw;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .white-box {
+        max-width: 700px;
+    }
+}
+
+.main-card {
+    margin-top: 10px;
+    width: 95vw;
+    max-width: 350px;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: 0 0 0 4px #3627bb;
+}
+
+@media (min-width: 900px) {
+    .main-card {
+        max-width: 400px;
+        min-width: 400px;
+    }
+}
+
+.header-green {
+    background: #4cc36a;
+    padding: 30px 0 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.players-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background: #fff;
+    padding: 10px 0 10px 0;
+    gap: 0;
+}
+
+.player-card {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 4px 0 4px;
+    border-right: 1px solid #000;
+    box-sizing: border-box;
+}
+.player-card:last-child {
+    border-right: none;
+}
+.player-circle {
+    width: 55px;
+    height: 55px;
+    background: #000;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.player-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+.player-name {
+    font-size: 1rem;
+    margin-bottom: 2px;
+    color: #000;
+    text-align: center;
+    word-break: break-word;
+}
+.player-role {
+    font-size: 0.95rem;
+    color: #000;
+    font-weight: bold;
+    text-align: center;
+    word-break: break-word;
+}
+
+.footer-red {
+    background: #ff0d0d;
+    padding: 25px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.year {
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 300;
+}
+
+.info-section {
+    background: #000;
+    width: 95vw;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0 0 0;
+    min-height: 220px;
+}
+
+@media (min-width: 900px) {
+    .info-section {
+        max-width: 400px;
+        min-width: 400px;
+    }
+}
+.champion {
+    color: #fff;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.champion b {
+    font-weight: bold;
+}
+.white-box {
+    background: #fff;
+    width: 85%;
+    height: 120px;
+    border-radius: 40px;
+    margin-bottom: 20px;
+    margin-top: 5px;
+}
+
+.footer-menu {
+    width: 95vw;
+    max-width: 350px;
+    background: #4cc36a;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 12px 0 10px 0;
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}
+
+@media (min-width: 900px) {
+    .footer-menu {
+        max-width: 400px;
+        min-width: 400px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+.footer-menu button {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    outline: none;
+    padding: 0 10px;
+}
